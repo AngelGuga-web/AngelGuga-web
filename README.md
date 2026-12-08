@@ -14,7 +14,7 @@ Operating mechanisms, operational costs, accessibility, transparency and securit
 
 ## Contact
 
-[<img src="https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/linkedin.svg" alt="LinkedIn" height="18" /> LinkedIn](https://www.linkedin.com/in/ang%C3%A9lica-d-2449b02a8/) · [<img src="https://cdn.simpleicons.org/x/black" alt="X" height="18" /> X](https://x.com/Angelguga29) · [<img src="https://cdn.simpleicons.org/github/black" alt="GitHub" height="18" /> Web3-Research](https://github.com/AngelGuga-web/Web3-Research) · [Escudo Cripto](https://www.escudocripto.com.br/)
+[<picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/linkedin/white" /><img src="https://cdn.simpleicons.org/linkedin/black" alt="LinkedIn" height="18" /></picture> LinkedIn](https://www.linkedin.com/in/ang%C3%A9lica-d-2449b02a8/) · [<picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/x/white" /><img src="https://cdn.simpleicons.org/x/black" alt="X" height="18" /></picture> X](https://x.com/Angelguga29) · [<picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/github/white" /><img src="https://cdn.simpleicons.org/github/black" alt="GitHub" height="18" /></picture> Web3-Research](https://github.com/AngelGuga-web/Web3-Research)
 
 ## Areas of Focus
 
@@ -51,12 +51,14 @@ Independent Web3 and DeFi research, product testing, usability analysis and evid
 
 [Web3-Research](https://github.com/AngelGuga-web/Web3-Research)
 
+Escudo Cripto, educational project: cryptocurrency classes with safety, Bitcoin, altcoins, stablecoins, blockchain and self-custody. [Escudo Cripto](https://www.escudocripto.com.br/)
+
 ## Technical Contributions
 
 ### FLOP Network
 
-- [#3035 — Fee changes during signing and rescue window closes before signing](https://github.com/flop-labs/network/issues/3035) — 2026-12-06
-- [#3158 — FLOP Chat: wallet-paid turns answer but never settle, so no Agent vouchers mint](https://github.com/flop-labs/network/issues/3158) — 2026-12-07
+- [#3035 — Fee changes during signing and rescue window closes before signing](https://github.com/flop-labs/network/issues/3035) (2026-12-06)
+- [#3158 — FLOP Chat: wallet-paid turns answer but never settle, so no Agent vouchers mint](https://github.com/flop-labs/network/issues/3158) (2026-12-07)
 
 Complete record of contributions: [Technical Contributions](https://github.com/AngelGuga-web/Web3-Research/blob/main/protocols/flop-network/technical-contributions.md)
 
