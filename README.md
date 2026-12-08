@@ -6,7 +6,7 @@ Web3 & DeFi | Product Research · User Experience · Functional Testing · Proto
 
 Practical experience in Web3, DeFi, NFTs and decentralized applications, with a focus on product research, user experience, usability and protocol operation.
 
-The work is based on critical investigation and the confrontation and reconciliation of evidence. It covers product conception, definition of requirements and direction of experimental development, with transparency and independent verifiability as working standards.
+The work is based on critical investigation and the cross-checking and reconciliation of evidence. It covers product conception, definition of requirements and direction of experimental development, with transparency and independent verifiability as working standards.
 
 Products are evaluated under real-world usage conditions, identifying successful experiences, failures, inconsistencies, operational limitations and opportunities for improvement.
 
@@ -32,16 +32,11 @@ Operating mechanisms, operational costs, accessibility, transparency and securit
 ## Research & Testing Methodology
 
 - Testing under real-world usage conditions.
-- Usability and user experience evaluation.
-- Investigation of operating mechanisms.
-- Comparison between expected and observed behavior.
-- Cross-checking evidence from different sources.
-- Distinguishing facts, hypotheses and interpretations.
-- Identification and reproduction of failures.
-- Collection of evidence and operational metrics.
-- On-chain validation of results, when applicable.
-- Documentation of successful and unsuccessful operations.
-- Identification of opportunities for functional and operational improvements.
+- Evaluation of usability, functionality and protocol behaviour.
+- Investigation, reproduction and documentation of failures.
+- Cross-checking evidence and distinguishing facts, hypotheses and interpretations.
+- On-chain validation and operational cost analysis, when applicable.
+- Documentation of results, limitations and improvement opportunities.
 
 Full methodology: [Research & Testing Methodology](https://github.com/AngelGuga-web/Web3-Research/blob/main/methodology/research-and-testing.md)
 
@@ -86,7 +81,7 @@ Evidence: [Evidence index](https://github.com/AngelGuga-web/Web3-Research/tree/m
 
 ### Radar Web3, Experimental Agent Development
 
-Experimental project conceived to investigate and interact with decentralized artificial intelligence infrastructure. Implemented monitoring, diagnosis and interaction with the network, with operational controls and identity management. Validated network diagnosis, failure investigation and evidence production.
+Experimental project conceived to investigate and interact with decentralized artificial intelligence infrastructure. Implemented monitoring, diagnosis and interaction with the network, with operational controls and identity management. Documented network diagnostics, failure investigations and evidence production.
 
 Development record: [Radar Web3 development](https://github.com/AngelGuga-web/Web3-Research/blob/main/protocols/flop-network/radar-web3-development.md)
 
@@ -115,7 +110,7 @@ AI Agents · Research Automation · SDK-assisted Operations
 - Authenticity in the presentation of results, including successful and unsuccessful operations.
 - Independence in the evaluation of products and protocols.
 - Transparency in methods, evidence and limitations.
-- Critical investigation, with confrontation and reconciliation of evidence.
+- Critical investigation, with cross-checking and reconciliation of evidence.
 - Operational security in wallets, identities, authorizations and cost control.
 - Independent verifiability of results.
 
