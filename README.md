@@ -51,7 +51,17 @@ Independent Web3 and DeFi research, product testing, usability analysis and evid
 
 [Web3-Research](https://github.com/AngelGuga-web/Web3-Research)
 
-Escudo Cripto, cryptocurrency education: classes taught by Angélica Dias on Bitcoin, altcoins, stablecoins, blockchain and self-custody. [Escudo Cripto](https://www.escudocripto.com.br/)
+## Web3 Education
+
+**Escudo Cripto**
+
+Founder & Web3 Educator
+
+Educational project focused on cryptocurrency, blockchain, self-custody, security and decentralized finance (DeFi), guiding learners from foundational concepts to practical Web3 applications.
+
+From Zero to DeFi.
+
+[Escudo Cripto](https://www.escudocripto.com.br/)
 
 ## Technical Contributions
 
