@@ -83,24 +83,24 @@ November 2026 – present.
 
 ## Tools, Technologies & Practices
 
-### Web3 — direct use
+### Web3
 
 - Web3 Wallets, with Talisman
 - Polkadot.js Apps, for signing and consultation
 - Blockchain Explorers, with Flopscan
 - FLOP Chat
 
-### Research & Documentation — direct use
+### Research & Documentation
 
 - GitHub
 - Issue Tracking
 - Technical Reports
 - Evidence-based Testing
 
-### Artificial Intelligence — agent-operated
+### Artificial Intelligence
 
 - AI Agents
 - Agent-directed Workflows
 - AI-powered Research
 - Operational Automation
-- On-chain queries, SDK and verification scripts, operated through the agent, with user signing when required
+- On-chain queries, SDK and verification scripts
