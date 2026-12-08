@@ -92,23 +92,23 @@ Development record: [Radar Web3 development](https://github.com/AngelGuga-web/We
 
 Investigation records: [Radar Web3 bug investigations](https://github.com/AngelGuga-web/Web3-Research/blob/main/protocols/flop-network/radar/radar-bugs.md)
 
-## Tools, Technologies & Practices
+## Technologies & Research Practices
 
-### Networks
+### Blockchain Ecosystems
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/polkadot/white" /><img src="https://cdn.simpleicons.org/polkadot/black" alt="Polkadot" height="20" /></picture> Polkadot · <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/ethereum/white" /><img src="https://cdn.simpleicons.org/ethereum/black" alt="Ethereum" height="20" /></picture> Ethereum · <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/solana/white" /><img src="https://cdn.simpleicons.org/solana/black" alt="Solana" height="20" /></picture> Solana
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/ethereum/white" /><img src="https://cdn.simpleicons.org/ethereum/black" alt="Ethereum" height="20" /></picture> Ethereum · <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/solana/white" /><img src="https://cdn.simpleicons.org/solana/black" alt="Solana" height="20" /></picture> Solana · <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/polkadot/white" /><img src="https://cdn.simpleicons.org/polkadot/black" alt="Polkadot" height="20" /></picture> Polkadot
 
-### Web3 & Blockchain
+### Web3 & DeFi
 
-Talisman · Polkadot.js Apps · Blockchain Explorers · Flopscan · FLOP Chat
+Decentralized Applications · DeFi Protocols · Smart Contract Interaction · Blockchain Explorers · On-chain Analysis
 
 ### Research & Documentation
 
-GitHub · Issue Tracking · Functional Testing · Technical Reports · Evidence-based Analysis
+GitHub · Issue Tracking · Technical Documentation
 
-### Operational & Analytical Workflows
+### Experimental Development & Automation
 
-AI Agents · Research Automation · SDK-assisted Operations · On-chain Queries · Evidence Verification
+AI Agents · Research Automation · SDK-assisted Operations
 
 ## Working Principles
 
