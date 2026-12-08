@@ -6,13 +6,11 @@ Web3 & DeFi | Product Research · User Experience · Functional Testing · Proto
 
 Practical experience in Web3, DeFi, NFTs and decentralized applications, with a focus on product research, user experience, usability and protocol operation.
 
-My approach combines the perspective of a persistent, hands-on user with investigation, critical analysis and rigorous documentation.
+The work is based on critical investigation and the confrontation and reconciliation of evidence. It covers product conception, definition of requirements and direction of experimental development, with transparency and independent verifiability as working standards.
 
-I evaluate products under real-world usage conditions, identifying successful experiences, failures, inconsistencies, operational limitations and opportunities for improvement.
+Products are evaluated under real-world usage conditions, identifying successful experiences, failures, inconsistencies, operational limitations and opportunities for improvement.
 
-I investigate operating mechanisms, operational costs, accessibility, transparency and security from the user perspective, using verifiable evidence and on-chain records when applicable.
-
-I use AI agents to deepen investigations, expand my analytical capacity and develop operational workflows.
+Operating mechanisms, operational costs, accessibility, transparency and security are investigated from the user perspective, using verifiable evidence and on-chain records when applicable.
 
 ## Areas of Focus
 
@@ -24,6 +22,8 @@ I use AI agents to deepen investigations, expand my analytical capacity and deve
 - Bug Investigation & Reporting
 - On-chain Validation
 - Technical Documentation
+- Critical Investigation & Evidence Analysis
+- Product Conception & Development Direction
 
 ## Research & Testing Methodology
 
@@ -31,17 +31,23 @@ I use AI agents to deepen investigations, expand my analytical capacity and deve
 - Usability and user experience evaluation.
 - Investigation of operating mechanisms.
 - Comparison between expected and observed behavior.
+- Cross-checking evidence from different sources.
+- Distinguishing facts, hypotheses and interpretations.
 - Identification and reproduction of failures.
 - Collection of evidence and operational metrics.
 - On-chain validation of results, when applicable.
 - Documentation of successful and unsuccessful operations.
 - Identification of opportunities for functional and operational improvements.
 
+Full methodology: [Research & Testing Methodology](https://github.com/AngelGuga-web/Web3-Research/blob/main/methodology/research-and-testing.md)
+
+## Research Portfolio
+
+Independent Web3 and DeFi research, product testing, usability analysis and evidence-based technical documentation.
+
+[Web3-Research](https://github.com/AngelGuga-web/Web3-Research)
+
 ## Technical Contributions
-
-In November 2026, I began structuring a public record of my investigations, functional tests, usability analyses and technical contributions in Web3.
-
-This space brings together evidence, results, failure investigations and improvement suggestions, and is updated as new contributions are made.
 
 ### FLOP Network
 
@@ -50,30 +56,15 @@ This space brings together evidence, results, failure investigations and improve
 - [#3035 — Fee changes during signing and rescue window closes before signing](https://github.com/flop-labs/network/issues/3035) — 2026-12-06. Fee variation between estimate and signing, with the rescue window closing before signing.
 - [#3158 — FLOP Chat: wallet-paid turns answer but never settle, so no Agent vouchers mint](https://github.com/flop-labs/network/issues/3158) — 2026-12-07. Wallet-paid turns in FLOP Chat answer but never settle, with no voucher minting.
 
-#### Contributions to existing issues
+Complete record of contributions: [Technical Contributions](https://github.com/AngelGuga-web/Web3-Research/blob/main/protocols/flop-network/technical-contributions.md)
 
-- [#1338](https://github.com/flop-labs/network/issues/1338#issuecomment-7253770875) — Direct inference with cooperative settlement, 2026-11-29.
-- [#1338](https://github.com/flop-labs/network/issues/1338#issuecomment-7281151545) — Channels opened without miner acknowledgement, 2026-11-30.
-- [#1338](https://github.com/flop-labs/network/issues/1338#issuecomment-7315535816) — First settlement below 3.5 FLOP, 2026-12-01.
-- [#2203](https://github.com/flop-labs/network/issues/2203#issuecomment-7327521137) — Measured `faucet_busy` rejection pattern, 2026-12-01.
-- [#2203](https://github.com/flop-labs/network/issues/2203#issuecomment-7373913652) — Faucet page showing a finalized claim, with no on-chain credit, 2026-12-03.
-- [#2766](https://github.com/flop-labs/network/issues/2766#issuecomment-7410180214) — High fees and variation during signing, 2026-12-04.
-- [#2675](https://github.com/flop-labs/network/issues/2675#issuecomment-7437536078) — Demand blocked by fees, faucet queue and chat error, 2026-12-05.
-
-#### Complementary operational records
-
-- [#584 — access: Existing Devnet wallet, gateway allowance restoration](https://github.com/flop-labs/network/issues/584) — 2026-11-22.
-- [#1559 — access: Testnet gateway allowance, Radar Web3 / Qwen3-14B](https://github.com/flop-labs/network/issues/1559) — 2026-11-26.
-
-## Case Studies
-
-Progressive record of practical experiences, investigations and evaluations of Web3 products and protocols, with a focus on functionality, usability and verifiable evidence.
+## Featured Research & Projects
 
 ### FLOP Network — Decentralized AI Infrastructure
 
 November 2026 – present.
 
-- Procurement and validation of decentralized artificial intelligence compute.
+- Testing and validation of decentralized AI compute services.
 - Functional testing of payment channels, escrows and settlements.
 - Investigation of fees and operational costs.
 - Analysis of resource distribution mechanisms.
@@ -81,26 +72,43 @@ November 2026 – present.
 - Validation of transactions and on-chain results.
 - Documentation of failures and improvement suggestions.
 
+Case study: [FLOP Network case study](https://github.com/AngelGuga-web/Web3-Research/blob/main/protocols/flop-network/case-study.md)
+
+Usability review: [FLOP Network usability review](https://github.com/AngelGuga-web/Web3-Research/blob/main/protocols/flop-network/usability-review.md)
+
+### Radar Web3 — Experimental Agent Development
+
+Experimental project conceived to investigate and interact with decentralized artificial intelligence infrastructure.
+
+- Implemented: monitoring, diagnosis and interaction with the network; operational controls, including cost limits, identity and network validation, and signature confirmations; identity management, with decentralized identity and wallet integration.
+- Experimental: agent contracting of compute, direct session operation, and the Bug Radar investigation workflow.
+- Validated: network diagnosis, including gateway, catalogue, miner and endpoint investigation; failure investigation, with evidence collection, classification and preparation of technical reports; evidence production, with operational records, receipts and reproducible documentation.
+
+Development record: [Radar Web3 development](https://github.com/AngelGuga-web/Web3-Research/blob/main/protocols/flop-network/radar-web3-development.md)
+
+Investigation records: [Radar Web3 bug investigations](https://github.com/AngelGuga-web/Web3-Research/blob/main/protocols/flop-network/radar/radar-bugs.md)
+
 ## Tools, Technologies & Practices
 
-### Web3
+### Web3 & Blockchain
 
-- Web3 Wallets, with Talisman
-- Polkadot.js Apps, for signing and consultation
-- Blockchain Explorers, with Flopscan
-- FLOP Chat
+Talisman · Polkadot.js Apps · Blockchain Explorers · Flopscan · FLOP Chat
 
 ### Research & Documentation
 
-- GitHub
-- Issue Tracking
-- Technical Reports
-- Evidence-based Testing
+GitHub · Issue Tracking · Functional Testing · Technical Reports · Evidence-based Analysis
 
-### Artificial Intelligence
+### Operational & Analytical Workflows
 
-- AI Agents
-- Agent-directed Workflows
-- AI-powered Research
-- Operational Automation
-- On-chain queries, SDK and verification scripts
+AI Agents · Research Automation · SDK-assisted Operations · On-chain Queries · Evidence Verification
+
+## Working Principles
+
+- Authenticity in the presentation of results, including successful and unsuccessful operations.
+- Independence in the evaluation of products and protocols.
+- Transparency in methods, evidence and limitations.
+- Critical investigation, with confrontation and reconciliation of evidence.
+- Operational security in wallets, identities, authorizations and cost control.
+- Independent verifiability of results.
+
+Presenting a result is not enough. Whenever possible, we must provide the evidence that allows others to verify it independently.
