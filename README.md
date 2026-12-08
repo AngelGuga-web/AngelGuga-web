@@ -86,7 +86,7 @@ Investigation records: [Radar Web3 bug investigations](https://github.com/AngelG
 
 ### Networks
 
-<img src="https://cdn.simpleicons.org/polkadot/black" alt="Polkadot" height="20" /> Polkadot · <img src="https://cdn.simpleicons.org/ethereum/black" alt="Ethereum" height="20" /> Ethereum · <img src="https://cdn.simpleicons.org/solana/black" alt="Solana" height="20" /> Solana
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/polkadot/white" /><img src="https://cdn.simpleicons.org/polkadot/black" alt="Polkadot" height="20" /></picture> Polkadot · <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/ethereum/white" /><img src="https://cdn.simpleicons.org/ethereum/black" alt="Ethereum" height="20" /></picture> Ethereum · <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/solana/white" /><img src="https://cdn.simpleicons.org/solana/black" alt="Solana" height="20" /></picture> Solana
 
 ### Web3 & Blockchain
 
