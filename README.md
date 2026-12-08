@@ -12,6 +12,10 @@ Products are evaluated under real-world usage conditions, identifying successful
 
 Operating mechanisms, operational costs, accessibility, transparency and security are investigated from the user perspective, using verifiable evidence and on-chain records when applicable.
 
+## Contact
+
+[<img src="https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/linkedin.svg" alt="LinkedIn" height="18" /> LinkedIn](https://www.linkedin.com/in/ang%C3%A9lica-d-2449b02a8/) · [<img src="https://cdn.simpleicons.org/x/black" alt="X" height="18" /> X](https://x.com/Angelguga29) · [<img src="https://cdn.simpleicons.org/github/black" alt="GitHub" height="18" /> Web3-Research](https://github.com/AngelGuga-web/Web3-Research) · [Escudo Cripto](https://www.escudocripto.com.br/)
+
 ## Areas of Focus
 
 - Web3 & DeFi
@@ -51,44 +55,36 @@ Independent Web3 and DeFi research, product testing, usability analysis and evid
 
 ### FLOP Network
 
-#### Technical investigation issues
-
-- [#3035 — Fee changes during signing and rescue window closes before signing](https://github.com/flop-labs/network/issues/3035) — 2026-12-06. Fee variation between estimate and signing, with the rescue window closing before signing.
-- [#3158 — FLOP Chat: wallet-paid turns answer but never settle, so no Agent vouchers mint](https://github.com/flop-labs/network/issues/3158) — 2026-12-07. Wallet-paid turns in FLOP Chat answer but never settle, with no voucher minting.
+- [#3035 — Fee changes during signing and rescue window closes before signing](https://github.com/flop-labs/network/issues/3035) — 2026-12-06
+- [#3158 — FLOP Chat: wallet-paid turns answer but never settle, so no Agent vouchers mint](https://github.com/flop-labs/network/issues/3158) — 2026-12-07
 
 Complete record of contributions: [Technical Contributions](https://github.com/AngelGuga-web/Web3-Research/blob/main/protocols/flop-network/technical-contributions.md)
 
 ## Featured Research & Projects
 
-### FLOP Network — Decentralized AI Infrastructure
+### FLOP Network, Decentralized AI Infrastructure
 
-November 2026 – present.
-
-- Testing and validation of decentralized AI compute services.
-- Functional testing of payment channels, escrows and settlements.
-- Investigation of fees and operational costs.
-- Analysis of resource distribution mechanisms.
-- Investigation of inconsistencies between interfaces and blockchain.
-- Validation of transactions and on-chain results.
-- Documentation of failures and improvement suggestions.
+November 2026 to present. Testing and validation of decentralized AI compute services, functional testing of payment channels, escrows and settlements, and investigation of fees, costs and inconsistencies between interfaces and blockchain.
 
 Case study: [FLOP Network case study](https://github.com/AngelGuga-web/Web3-Research/blob/main/protocols/flop-network/case-study.md)
 
 Usability review: [FLOP Network usability review](https://github.com/AngelGuga-web/Web3-Research/blob/main/protocols/flop-network/usability-review.md)
 
-### Radar Web3 — Experimental Agent Development
+Evidence: [Evidence index](https://github.com/AngelGuga-web/Web3-Research/tree/main/protocols/flop-network/evidence)
 
-Experimental project conceived to investigate and interact with decentralized artificial intelligence infrastructure.
+### Radar Web3, Experimental Agent Development
 
-- Implemented: monitoring, diagnosis and interaction with the network; operational controls, including cost limits, identity and network validation, and signature confirmations; identity management, with decentralized identity and wallet integration.
-- Experimental: agent contracting of compute, direct session operation, and the Bug Radar investigation workflow.
-- Validated: network diagnosis, including gateway, catalogue, miner and endpoint investigation; failure investigation, with evidence collection, classification and preparation of technical reports; evidence production, with operational records, receipts and reproducible documentation.
+Experimental project conceived to investigate and interact with decentralized artificial intelligence infrastructure. Implemented monitoring, diagnosis and interaction with the network, with operational controls and identity management. Validated network diagnosis, failure investigation and evidence production.
 
 Development record: [Radar Web3 development](https://github.com/AngelGuga-web/Web3-Research/blob/main/protocols/flop-network/radar-web3-development.md)
 
 Investigation records: [Radar Web3 bug investigations](https://github.com/AngelGuga-web/Web3-Research/blob/main/protocols/flop-network/radar/radar-bugs.md)
 
 ## Tools, Technologies & Practices
+
+### Networks
+
+<img src="https://cdn.simpleicons.org/polkadot/black" alt="Polkadot" height="20" /> Polkadot · <img src="https://cdn.simpleicons.org/ethereum/black" alt="Ethereum" height="20" /> Ethereum · <img src="https://cdn.simpleicons.org/solana/black" alt="Solana" height="20" /> Solana
 
 ### Web3 & Blockchain
 
