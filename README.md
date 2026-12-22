@@ -60,18 +60,34 @@ From Zero to DeFi.
 
 ## Technical Contributions
 
+Quality, reproducibility and consumer impact matter more than volume. The counts below provide context, not a substitute for reading the evidence.
+
 ### FLOP Network
 
-- [#3035 — Fee changes during signing and rescue window closes before signing](https://github.com/flop-labs/network/issues/3035) (2026-12-06)
-- [#3158 — FLOP Chat: wallet-paid turns answer but never settle, so no Agent vouchers mint](https://github.com/flop-labs/network/issues/3158) (2026-12-07)
+Verified on 2026-12-22 in flop-labs/network: 10 issues opened, 35 comments, participation in 25 distinct issues and 45 public contributions in total. Selected work:
 
-Complete record of contributions: [Technical Contributions](https://github.com/AngelGuga-web/Web3-Research/blob/main/protocols/flop-network/technical-contributions.md)
+- [#4102 — Commercial readiness barriers to customer adoption and retention](https://github.com/flop-labs/network/issues/4102) (2026-12-20; updated 2026-12-22)
+- [#3580 — Direct inference execution and settlement failures and financial impact](https://github.com/flop-labs/network/issues/3580) (2026-12-12; updated through 2026-12-22)
+- [#3857 — Impact of prolonged escrow lock on customer experience and retention](https://github.com/flop-labs/network/issues/3857) (2026-12-16)
+- [#3362 — Clarification of the 9 December voucher rule](https://github.com/flop-labs/network/issues/3362) (2026-12-09; updated through 2026-12-18)
+- [#3158 — FLOP Chat: wallet-paid turns answer but never settle](https://github.com/flop-labs/network/issues/3158) (2026-12-07; closed as completed on 2026-12-10, without treating closure alone as proof that every reported case was resolved)
+- [#3035 — Fee changes during signing and rescue window closes before signing](https://github.com/flop-labs/network/issues/3035) (2026-12-06)
+
+Complete chronological record: [Technical Contributions](https://github.com/AngelGuga-web/Web3-Research/blob/main/protocols/flop-network/technical-contributions.md)
+
+### ASI Chain
+
+- [#99 — Credited operations not found in explorer while indexer lags](https://github.com/asi-alliance/asi-chain-explorer/issues/99) (2026-12-13)
+- [#144 — Transactions history empty after confirmed credits](https://github.com/asi-alliance/asi-chain-wallet/issues/144) (2026-12-13)
+- [#146 — Send refused as network busy stays Pending and reserves the balance three times](https://github.com/asi-alliance/asi-chain-wallet/issues/146) (2026-12-16; updated the same day)
+
+Complete chronological record: [ASI Chain Technical Contributions](https://github.com/AngelGuga-web/Web3-Research/blob/main/protocols/asi-chain/technical-contributions.md)
 
 ## Featured Research & Projects
 
 ### FLOP Network, Decentralized AI Infrastructure
 
-November 2026 to present. Testing and validation of decentralized AI compute services, functional testing of payment channels, escrows and settlements, and investigation of fees, costs and inconsistencies between interfaces and blockchain.
+November 2026 to 2026-12-22 in this update. Testing and validation of decentralized AI compute services, functional testing of payment channels, escrows and settlements, and investigation of fees, costs and inconsistencies between interfaces and blockchain.
 
 Case study: [FLOP Network case study](https://github.com/AngelGuga-web/Web3-Research/blob/main/protocols/flop-network/case-study.md)
 
@@ -115,3 +131,17 @@ AI Agents · Research Automation · SDK-assisted Operations
 - Independent verifiability of results.
 
 Presenting a result is not enough. Whenever possible, we must provide the evidence that allows others to verify it independently.
+
+
+Radar Web3 now also has a documented coordination role alongside Angel Agent in consumer-side research and reporting. This portfolio records outcomes, evidence and limitations, not internal operating methods.
+
+
+---
+
+## Document control
+
+- Period analysed: professional profile and public contributions through 2026-12-22; historical FLOP sections retain their original November and December 2026 periods
+- Updated: 2026-12-22
+- Last verified: 2026-12-22
+- Sources: public GitHub API records for AngelGuga-web; linked public issues and comments; the historical sections above, preserved with their original periods and audit dates.
+- Maintenance rule: every new public GitHub contribution is added to the chronological portfolio index with its date, direct link, description and verification state. A contribution is not documentarily complete until that index is updated.
